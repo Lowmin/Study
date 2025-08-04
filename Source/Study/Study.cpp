@@ -1,0 +1,7 @@
+// Fill out your copyright notice in the Description page of Project Settings.
+
+#include "Study.h"
+#include "Modules/ModuleManager.h"
+
+IMPLEMENT_PRIMARY_GAME_MODULE( FDefaultGameModuleImpl, Study, "Study" );
+DEFINE_LOG_CATEGORY(STUDY);
